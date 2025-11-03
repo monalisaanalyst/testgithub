@@ -1,0 +1,2 @@
+# first project in Git
+Hello World - Welcome to Git
